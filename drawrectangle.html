@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Canvas Rectangle</title>
+</head>
+<body>
+    <h2>Draw Rectangle using Canvas</h2>
+
+    <!-- Canvas element -->
+    <canvas id="myCanvas" width="400" height="300" style="border:1px solid black;"></canvas>
+
+    <script>
+        // Get canvas element
+        var canvas = document.getElementById("myCanvas");
+        var ctx = canvas.getContext("2d");
+
+        // Draw a filled rectangle
+        ctx.fillStyle = "blue";
+        ctx.fillRect(50, 50, 200, 100); // x, y, width, height
+
+        // Draw a rectangle border
+        ctx.strokeStyle = "red";
+        ctx.lineWidth = 3;
+        ctx.strokeRect(100, 180, 150, 80); // x, y, width, height
+    </script>
+</body>
+</html>

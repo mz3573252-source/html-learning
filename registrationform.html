@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> registration form </title>
+    </head>
+    <body>
+        <h1> registration form </h1>
+        <form>
+            name:<input type="text" name="name"><br><br>
+            email:<input type="text" name="email"><br><br>
+            date of birth:<input type="date" name="dob"><br><br>
+            gender:<input type="radio" name="gender" value="male"> male
+            <input type="radio" name="gender" value="female"> female
+            <input type="radio" name="gender" value="other"> other
+            <br><br>
+            phone:<input type="tel" name="phone" pattern="[0-9]{10}" placeholder="10 digit number" required>
+            <br><br>
+            address:<input type="text area" name="address" row="4" col="30"><br><br>
+            <input type="submit"value="register">
+
+
+        </form>
+    </body>
+</html>

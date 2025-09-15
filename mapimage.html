@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Map Example</title>
+</head>
+<body>
+    <h2>Image Map with Clickable Areas</h2>
+
+    <!-- Image with map -->
+    <img src="world-map.jpg" alt="World Map" usemap="#mymap" width="600">
+
+    <!-- Defining clickable areas -->
+    <map name="mymap">
+        <!-- Rectangle area -->
+        <area shape="rect" coords="50,50,200,150" href="https://en.wikipedia.org/wiki/India" alt="India" target="_blank">
+
+        <!-- Circle area -->
+        <area shape="circle" coords="300,120,50" href="https://en.wikipedia.org/wiki/USA" alt="USA" target="_blank">
+
+        <!-- Polygon area -->
+        <area shape="poly" coords="400,200,450,250,420,280,380,240" href="https://en.wikipedia.org/wiki/Australia" alt="Australia" target="_blank">
+    </map>
+</body>
+</html>

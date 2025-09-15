@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Page Layout Example</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+        header {
+            background: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 24px;
+        }
+        nav {
+            background: #333;
+            color: white;
+            padding: 10px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            padding: 5px;
+        }
+        nav a:hover {
+            background: #575757;
+            border-radius: 5px;
+        }
+        .container {
+            display: flex;
+            min-height: 400px;
+        }
+        .menu {
+            width: 20%;
+            background: #f2f2f2;
+            padding: 15px;
+        }
+        .content {
+            width: 80%;
+            padding: 15px;
+        }
+        footer {
+            background: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        My Website Header
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <div class="container">
+        <div class="menu">
+            <h3>Menu</h3>
+            <ul>
+                <li><a href="#">Link 1</a></li>
+                <li><a href="#">Link 2</a></li>
+                <li><a href="#">Link 3</a></li>
+            </ul>
+        </div>
+        <div class="content">
+            <h2>Main Content Area</h2>
+            <p>This is where your main content will appear. You can add text, images, videos, or anything here.</p>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2025 My Website. All Rights Reserved.
+    </footer>
+
+</body>
+</html>
